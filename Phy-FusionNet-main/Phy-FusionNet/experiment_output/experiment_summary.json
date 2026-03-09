@@ -1,0 +1,80 @@
+{
+  "timestamp": "2026-03-09T10:02:59.635793",
+  "seed": 42,
+  "artifacts": {
+    "final_model": "/liyahang/Phy-FusionNet/Phy-FusionNet-main/Phy-FusionNet/experiment_output/final_best_model.pth",
+    "confusion_matrix": "/liyahang/Phy-FusionNet/Phy-FusionNet-main/Phy-FusionNet/experiment_output/confusion_matrix.png"
+  },
+  "metrics": {
+    "final_best_val_f1": 1.0,
+    "test_loss": 0.003905992942374422,
+    "test_accuracy": 0.9959555106167847,
+    "test_f1_macro": 0.9939383313144932,
+    "classification_report": {
+      "Baseline": {
+        "precision": 0.9981060606060606,
+        "recall": 1.0,
+        "f1-score": 0.9990521327014218,
+        "support": 527.0
+      },
+      "Stress": {
+        "precision": 0.9932885906040269,
+        "recall": 0.9966329966329966,
+        "f1-score": 0.9949579831932773,
+        "support": 297.0
+      },
+      "Amusement": {
+        "precision": 0.9938650306748467,
+        "recall": 0.9818181818181818,
+        "f1-score": 0.9878048780487805,
+        "support": 165.0
+      },
+      "accuracy": 0.9959555106167847,
+      "macro avg": {
+        "precision": 0.9950865606283114,
+        "recall": 0.9928170594837261,
+        "f1-score": 0.9939383313144932,
+        "support": 989.0
+      },
+      "weighted avg": {
+        "precision": 0.9959518052680885,
+        "recall": 0.9959555106167847,
+        "f1-score": 0.9959462081093038,
+        "support": 989.0
+      }
+    }
+  },
+  "config": {
+    "loss_function": {
+      "type": "FocalLoss",
+      "alpha": 1,
+      "gamma": 2
+    }
+  },
+  "software": {
+    "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+    "pandas": "2.2.3",
+    "numpy": "1.26.4",
+    "torch": "1.12.1+cu113",
+    "optuna": "4.4.0"
+  },
+  "hardware": {
+    "platform": "Linux-5.4.0-150-generic-x86_64-with-glibc2.31",
+    "device": "cuda"
+  },
+  "notes": [],
+  "optuna": {
+    "best_params": {
+      "embed_dim": 256,
+      "memory_dim": 128,
+      "num_heads": 4,
+      "num_layers": 2,
+      "dropout": 0.3803345035229626,
+      "learning_rate": 0.0002607024758370766,
+      "weight_decay": 1.0994335574766194e-06,
+      "focal_gamma": 2.9548647782429915
+    },
+    "best_val_f1": 1.0
+  },
+  "runtime_sec": 208.416
+}
