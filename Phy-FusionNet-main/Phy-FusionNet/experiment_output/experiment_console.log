@@ -85,3 +85,90 @@ Confusion matrix saved to /liyahang/Phy-FusionNet/Phy-FusionNet-main/Phy-FusionN
 --- Script execution finished ---
 All outputs, logs, and models are saved in the '/liyahang/Phy-FusionNet/Phy-FusionNet-main/Phy-FusionNet/experiment_output' directory.
 [ExperimentLogger] Summary saved -> /liyahang/Phy-FusionNet/Phy-FusionNet-main/Phy-FusionNet/experiment_output/experiment_summary.json
+
+====================================================================================================
+[2026-03-09T20:46:01.371085] Experiment logging started. Console tee -> /liyahang/Phy-FusionNet/Phy-FusionNet-main/Phy-FusionNet/experiment_output/experiment_console.log
+====================================================================================================
+
+Loading and processing data...
+Inferred category mapping: {'Baseline': 0, 'Stress': 1, 'Amusement': 2}
+Filtered for relevant categories: 13184 rows remaining from 13184
+After dropping NaNs: 6590 rows remaining
+Splitting data into train, validation, and test sets...
+Standardizing features...
+Applying SMOTE to the training set...
+Class distribution after SMOTE:
+0    2456
+1    2456
+2    2456
+Name: count, dtype: int64
+Skipping polynomial features.
+Train loader: 58 batches of size 128
+Validation loader: 8 batches
+Test loader: 8 batches
+Using device: cuda
+
+--- Starting Optuna Hyperparameter Optimization ---
+
+Optuna Optimization Finished.
+Best Trial: 0, Best Validation F1-Score: 1.0000
+Best Hyperparameters: {'embed_dim': 256, 'memory_dim': 128, 'num_heads': 4, 'num_layers': 2, 'dropout': 0.3803345035229626, 'learning_rate': 0.0002607024758370766, 'weight_decay': 1.0994335574766194e-06, 'focal_gamma': 2.9548647782429915}
+Could not generate Optuna visualization charts: 
+
+Kaleido requires Google Chrome to be installed.
+
+Either download and install Chrome yourself following Google's instructions for your operating system,
+or install it from your terminal by running:
+
+    $ plotly_get_chrome
+
+
+
+--- Starting final model training with best hyperparameters ---
+Epoch 1/100 | Train Loss: 0.0879 Acc: 0.8640 F1: 0.8639 | Val Loss: 0.0176 Acc: 0.9676 F1: 0.9522
+  New best validation F1: 0.9522. Model saved.
+Epoch 2/100 | Train Loss: 0.0147 Acc: 0.9682 F1: 0.9682 | Val Loss: 0.0073 Acc: 0.9879 F1: 0.9816
+  New best validation F1: 0.9816. Model saved.
+Epoch 3/100 | Train Loss: 0.0057 Acc: 0.9886 F1: 0.9886 | Val Loss: 0.0048 Acc: 0.9929 F1: 0.9895
+  New best validation F1: 0.9895. Model saved.
+Epoch 4/100 | Train Loss: 0.0030 Acc: 0.9931 F1: 0.9931 | Val Loss: 0.0018 Acc: 0.9949 F1: 0.9922
+  New best validation F1: 0.9922. Model saved.
+Epoch 5/100 | Train Loss: 0.0017 Acc: 0.9961 F1: 0.9961 | Val Loss: 0.0004 Acc: 1.0000 F1: 1.0000
+  New best validation F1: 1.0000. Model saved.
+Epoch 6/100 | Train Loss: 0.0009 Acc: 0.9981 F1: 0.9981 | Val Loss: 0.0008 Acc: 0.9980 F1: 0.9971
+Epoch 7/100 | Train Loss: 0.0015 Acc: 0.9974 F1: 0.9974 | Val Loss: 0.0013 Acc: 0.9970 F1: 0.9953
+Epoch 8/100 | Train Loss: 0.0024 Acc: 0.9950 F1: 0.9950 | Val Loss: 0.0017 Acc: 0.9939 F1: 0.9919
+Epoch 9/100 | Train Loss: 0.0010 Acc: 0.9976 F1: 0.9976 | Val Loss: 0.0012 Acc: 0.9970 F1: 0.9958
+Epoch 10/100 | Train Loss: 0.0003 Acc: 0.9995 F1: 0.9995 | Val Loss: 0.0003 Acc: 0.9990 F1: 0.9987
+Epoch 11/100 | Train Loss: 0.0004 Acc: 0.9992 F1: 0.9992 | Val Loss: 0.0010 Acc: 0.9980 F1: 0.9971
+Epoch 12/100 | Train Loss: 0.0002 Acc: 0.9997 F1: 0.9997 | Val Loss: 0.0001 Acc: 1.0000 F1: 1.0000
+Epoch 13/100 | Train Loss: 0.0001 Acc: 1.0000 F1: 1.0000 | Val Loss: 0.0002 Acc: 1.0000 F1: 1.0000
+Epoch 14/100 | Train Loss: 0.0000 Acc: 1.0000 F1: 1.0000 | Val Loss: 0.0002 Acc: 1.0000 F1: 1.0000
+Epoch 15/100 | Train Loss: 0.0000 Acc: 1.0000 F1: 1.0000 | Val Loss: 0.0001 Acc: 1.0000 F1: 1.0000
+Epoch 16/100 | Train Loss: 0.0003 Acc: 0.9992 F1: 0.9992 | Val Loss: 0.0006 Acc: 0.9990 F1: 0.9987
+Epoch 00016: reducing learning rate of group 0 to 5.2140e-05.
+Epoch 17/100 | Train Loss: 0.0005 Acc: 0.9993 F1: 0.9993 | Val Loss: 0.0001 Acc: 1.0000 F1: 1.0000
+Epoch 18/100 | Train Loss: 0.0001 Acc: 1.0000 F1: 1.0000 | Val Loss: 0.0001 Acc: 1.0000 F1: 1.0000
+Epoch 19/100 | Train Loss: 0.0002 Acc: 0.9995 F1: 0.9995 | Val Loss: 0.0001 Acc: 1.0000 F1: 1.0000
+Epoch 20/100 | Train Loss: 0.0001 Acc: 1.0000 F1: 1.0000 | Val Loss: 0.0001 Acc: 1.0000 F1: 1.0000
+  Early stopping triggered.
+
+--- Evaluating final model on the test set ---
+Test Loss: 0.0039 | Test Accuracy: 99.60% | Test F1-Score (Macro): 0.9939
+
+Classification Report (Test Set):
+              precision    recall  f1-score   support
+
+    Baseline     0.9981    1.0000    0.9991       527
+      Stress     0.9933    0.9966    0.9950       297
+   Amusement     0.9939    0.9818    0.9878       165
+
+    accuracy                         0.9960       989
+   macro avg     0.9951    0.9928    0.9939       989
+weighted avg     0.9960    0.9960    0.9959       989
+
+Confusion matrix saved to /liyahang/Phy-FusionNet/Phy-FusionNet-main/Phy-FusionNet/experiment_output/confusion_matrix.png
+
+--- Script execution finished ---
+All outputs, logs, and models are saved in the '/liyahang/Phy-FusionNet/Phy-FusionNet-main/Phy-FusionNet/experiment_output' directory.
+[ExperimentLogger] Summary saved -> /liyahang/Phy-FusionNet/Phy-FusionNet-main/Phy-FusionNet/experiment_output/experiment_summary.json

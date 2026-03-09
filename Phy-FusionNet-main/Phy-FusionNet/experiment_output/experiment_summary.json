@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-03-09T10:02:59.635793",
+  "timestamp": "2026-03-09T20:46:01.371160",
   "seed": 42,
   "artifacts": {
     "final_model": "/liyahang/Phy-FusionNet/Phy-FusionNet-main/Phy-FusionNet/experiment_output/final_best_model.pth",
@@ -53,10 +53,10 @@
   },
   "software": {
     "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
-    "pandas": "2.2.3",
     "numpy": "1.26.4",
     "torch": "1.12.1+cu113",
-    "optuna": "4.4.0"
+    "optuna": "4.4.0",
+    "pandas": "2.2.3"
   },
   "hardware": {
     "platform": "Linux-5.4.0-150-generic-x86_64-with-glibc2.31",
@@ -76,5 +76,5 @@
     },
     "best_val_f1": 1.0
   },
-  "runtime_sec": 208.416
+  "runtime_sec": 211.983
 }
